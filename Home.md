@@ -1,1 +1,14 @@
-Welcome to the LayerLoader wiki!
+# Layout Loader Plugin
+This plugin finds all print templates (*.qpt) files in your QGIS profile "composer_templates" folder and presents them in a simple GUI.
+You Edit a Map Title, select the template you want (give the layout a unique name) and press "OK".
+The plugin will apply your map title to (supported) templates and pan/zoom any map elements to the same area as your map canvas.
+### Add Templates
+If you don't have all the templates you want a few is included in the plugin.
+Just click the "Add more..." button in the plugin dialog.
+You get the option to overwrite any current templates (Yes) or skip templates with the same name (No).
+The plugin will also copy some graphics and python functions that are required for some of the included templates.
+These will be available in your QGIS profile in your normal use of the program.
+### Tips
+If you want to exclude templates from the plugin list, but don't want to remove them. Just rename them so the extension is *.QPT (upper case)._This is not working in Beta 1_
+
+
