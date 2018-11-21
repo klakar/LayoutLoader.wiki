@@ -11,4 +11,5 @@ These will be available in your QGIS profile in your normal use of the program.
 ### Tips
 If you want to exclude templates from the plugin list, but don't want to remove them. Just rename them so the extension is *.QPT (upper case)._This is not working in Beta 1_
 
-
+### Included scripts and functions
+- Military function mgrs() _based on mgrspy from Boundless_
