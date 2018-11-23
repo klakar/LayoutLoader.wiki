@@ -13,4 +13,4 @@ If you want to exclude templates from the plugin list, but don't want to remove 
 If you want to remove any templates from the list (delete the template tiles) you just right click and select delete. You will not be prompted if you are sure, the file will be deleted immediately.
 
 ### Included scripts and functions
-- Military function mgrs() _based on mgrspy from Boundless_ (requires QGIS restart or manual activation)
+- Military function **mgrs()** _based on mgrspy by Boundless_ (requires QGIS restart or manual activation)
