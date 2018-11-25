@@ -14,3 +14,5 @@ If you want to remove any templates from the list (delete the template tiles) yo
 
 ### Included scripts and functions
 - Military function **mgrs()** _based on mgrspy by Boundless_ (requires QGIS restart or manual activation)
+- Military function **north_ref_svg()** generates north reference arrows in svg format
+- Military function **get_magnetic_declination()** gets the magnetic declination for lat/long from Internet
