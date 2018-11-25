@@ -11,6 +11,7 @@ These will be available in your QGIS profile in your normal use of the program. 
 ### Tips
 If you want to exclude templates from the plugin list, but don't want to remove them. Just rename them so the extension is *.QPT (upper case).
 If you want to remove any templates from the list (delete the template tiles) you just right click and select delete. You will not be prompted if you are sure, the file will be deleted immediately.
+When you want to use your own templates with the script, just include _{{title}}_ in any label. The script will replace this text with the Title you put into the dialogue.
 
 ### Included scripts and functions
 - Military function **mgrs()** _based on mgrspy by Boundless_ (requires QGIS restart or manual activation)
